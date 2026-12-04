@@ -22,7 +22,7 @@ I'm currently exploring **Java, Python, JavaScript, React, Node.js, SQL, MongoDB
 
 * 🎓 Pursuing **BCA in Artificial Intelligence & Data Science**
 * 💻 Currently strengthening my **DSA & Software Development** fundamentals
-* 🧩 Solved **120+ problems on LeetCode**
+* 🧩 Solved **150+ problems on LeetCode**
 * 🌐 Learning **Full-Stack Web Development**
 * 🤖 Exploring **AI & Data Science**
 * 📚 Currently working on improving my **Java, JavaScript and problem-solving skills**
@@ -70,7 +70,7 @@ Currently practicing DSA with **Java** and focusing on understanding patterns ra
 * Data Structures
 * Problem Solving
 
-🏆 **85+ LeetCode Problems Solved**
+🏆 **150+ LeetCode Problems Solved**
 
 ---
 
@@ -140,7 +140,7 @@ A concept for improving college transportation by helping students access campus
 
 ## 🏆 Coding Profiles
 
-* 💻 **LeetCode:** 120+ problems solved
+* 💻 **LeetCode:** 150+ problems solved
 * 🐙 **GitHub:** Building consistently and documenting my learning journey
 
 ---
