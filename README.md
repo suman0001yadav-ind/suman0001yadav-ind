@@ -102,29 +102,45 @@ I'm currently working through the **Web Development** learning journey and pract
 
 ## 🚀 Projects
 
-### 🚕 AeroRide
+🎬 BookMyShow – Full-Stack Movie Ticket Booking Platform
 
-A ride-booking application concept inspired by modern ride-hailing platforms, with a focus on a simple user experience and AI-powered voice interaction.
+A full-stack movie ticket booking application inspired by BookMyShow, designed to provide users with a smooth movie discovery, show selection, and ticket booking experience.
 
-**Focus:** Web Development • AI • APIs
+The platform includes separate user and admin functionality, allowing users to explore movies, select theatres and shows, choose seats, and proceed with online ticket booking.
 
----
+Key Features:
 
-### 📚 StudyConnect
+🔐 User Authentication and Role-Based Access Control
 
-A student-focused learning platform designed to help students access notes, practice questions, and AI-powered learning assistance.
+🎥 Movie Browsing and Movie Management
 
-**Focus:** Education • AI • Web Development
+🏢 Theatre and Screen Management
 
----
+📅 Show Scheduling and Management
 
-### 🚌 Smart Campus Bus
+💺 Interactive Seat Selection
 
-A concept for improving college transportation by helping students access campus bus routes and transportation information more efficiently.
+⚡ Real-Time Seat Availability Updates using Socket.IO
 
-**Focus:** Problem Solving • Smart Campus • Technology
+💳 Razorpay Payment Integration
 
----
+📧 Booking Confirmation Emails
+
+🛠️ Admin Dashboard for Managing Movies, Theatres, Shows, and Bookings
+
+🗄️ MongoDB Database Integration
+
+Tech Stack:
+
+React.js JavaScript Node.js Express.js MongoDB Mongoose JWT Socket.IO Razorpay CSS
+
+Project Links:
+
+🔗 GitHub Repository: BookMyShow Capstone
+
+🌐 Live Demo: BookMyShow Application
+
+⚙️ Backend API: Backend Deployment
 
 ## 📊 GitHub Stats
 
